@@ -1,0 +1,4 @@
+candidate_id,lca_bic,lca_mean_max_posterior,lca_converged,full_silhouette,macro_silhouette
+LCA|full_equal|k=2,1797.7804,0.954534,True,0.422477,0.313444
+LCA|full_equal|k=3,1905.1134,0.953728,True,0.400827,0.245046
+LCA|full_equal|k=4,2020.2771,0.96548,False,0.425967,0.28207

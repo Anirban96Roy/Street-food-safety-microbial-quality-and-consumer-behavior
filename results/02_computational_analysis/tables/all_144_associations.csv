@@ -1,0 +1,15 @@
+feature,cramers_v,p,valid_n,q_BH
+select_others,0.1331314801421987,0.1512,144,0.9
+hygiene_importance,0.11864810671068361,0.0854,144,0.9
+select_chotpoti,0.09212826620493231,0.2448,144,0.9
+uncovered_contamination,0.04109249028427819,0.3902,144,0.9
+reason,0.03134191107644977,0.4134,144,0.9
+amr_awareness,0.01828033388034764,0.4122,144,0.9
+foodborne_awareness,0.0,0.9564,144,1.0
+frequency,0.0,0.76,144,1.0
+amr_exposure_belief,0.0,0.9224,144,1.0
+select_fuchka,0.0,0.45,144,0.9
+select_chola,0.0,0.8348,144,1.0
+select_alur_chop,0.0,0.9398,144,1.0
+select_singhara,0.0,1.0,144,1.0
+select_chicken_fry,0.0,0.5504,144,0.9632000000000001

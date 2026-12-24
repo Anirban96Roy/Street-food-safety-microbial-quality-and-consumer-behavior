@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp
+Dummy,94,0,42,0
+Logistic regression,63,31,29,13
+Random forest,83,11,36,6

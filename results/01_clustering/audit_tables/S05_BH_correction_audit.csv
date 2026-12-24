@@ -1,0 +1,49 @@
+candidate_id,variable,permutation_p,bh_q_all_reported_incorrect,bh_q_within_model_incorrect,bh_q_all_reported_corrected,bh_q_within_model_corrected
+"Spectral RBF|full_equal|k=2,scale=1",frequency,0.528,0.959782,0.792,0.95978182,0.792
+"Spectral RBF|full_equal|k=2,scale=1",reason,0.3078,0.959782,1,0.91253333,0.792
+"Spectral RBF|full_equal|k=2,scale=1",checks_cleanliness,1,0.912533,0.792,1,1
+"Spectral RBF|omit_both_amr|k=2,scale=1",frequency,0.558,0.959782,0.7324,0.95978182,0.7324
+"Spectral RBF|omit_both_amr|k=2,scale=1",reason,0.7324,0.959782,0.7324,0.95978182,0.7324
+"Spectral RBF|omit_both_amr|k=2,scale=1",checks_cleanliness,0.28,0.959782,0.7324,0.91253333,0.7324
+"Spectral RBF|omit_both_amr|k=2,scale=2",frequency,0.2876,0.959782,0.489,0.91253333,0.489
+"Spectral RBF|omit_both_amr|k=2,scale=2",reason,0.489,0.959782,0.489,0.95978182,0.489
+"Spectral RBF|omit_both_amr|k=2,scale=2",checks_cleanliness,0.4322,0.959782,0.489,0.95978182,0.489
+"Spectral RBF|amr_downweight|k=2,scale=2",frequency,0.8252,0.912533,0.06,0.95978182,0.8252
+"Spectral RBF|amr_downweight|k=2,scale=2",reason,0.6724,0.959782,0.8252,0.95978182,0.8252
+"Spectral RBF|amr_downweight|k=2,scale=2",checks_cleanliness,0.02,1,0.8252,0.91253333,0.06
+"Spectral RBF|amr_upweight|k=2,scale=1",frequency,0.72,0.959782,0.8798,0.95978182,0.8798
+"Spectral RBF|amr_upweight|k=2,scale=1",reason,0.1904,0.959782,0.8798,0.91253333,0.5712
+"Spectral RBF|amr_upweight|k=2,scale=1",checks_cleanliness,0.8798,0.912533,0.5712,0.95978182,0.8798
+Consensus|full_equal|k=2,frequency,0.782,0.912533,0.5526,0.95978182,0.782
+Consensus|full_equal|k=2,reason,0.772,0.912533,0.782,0.95978182,0.782
+Consensus|full_equal|k=2,checks_cleanliness,0.1842,0.959782,0.782,0.91253333,0.5526
+"Spectral RBF|amr_weight_3|k=2,scale=0.5",frequency,0.744,0.912533,0.9324,0.95978182,0.9324
+"Spectral RBF|amr_weight_3|k=2,scale=0.5",reason,0.305,0.959782,0.9324,0.91253333,0.915
+"Spectral RBF|amr_weight_3|k=2,scale=0.5",checks_cleanliness,0.9324,0.912533,0.915,0.99456,0.9324
+"Spectral RBF|amr_weight_3|k=2,scale=0.75",frequency,0.7074,0.959782,0.513,0.95978182,0.7074
+"Spectral RBF|amr_weight_3|k=2,scale=0.75",reason,0.171,0.959782,0.7074,0.91253333,0.513
+"Spectral RBF|amr_weight_3|k=2,scale=0.75",checks_cleanliness,0.6476,0.959782,0.7074,0.95978182,0.7074
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.75",frequency,0.6344,0.959782,0.8038,0.95978182,0.8038
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.75",reason,0.1196,1,0.8038,0.91253333,0.3588
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.75",checks_cleanliness,0.8038,0.912533,0.3588,0.95978182,0.8038
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.5",frequency,0.6344,0.959782,0.8038,0.95978182,0.8038
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.5",reason,0.1196,0.99456,0.8038,0.91253333,0.3588
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.5",checks_cleanliness,0.8038,0.912533,0.3588,0.95978182,0.8038
+"Spectral RBF|amr_weight_2.5|k=2,scale=0.5",frequency,0.8732,0.912533,0.7206,0.95978182,0.8732
+"Spectral RBF|amr_weight_2.5|k=2,scale=0.5",reason,0.2402,0.959782,0.8732,0.91253333,0.7206
+"Spectral RBF|amr_weight_2.5|k=2,scale=0.5",checks_cleanliness,0.741,0.912533,0.8732,0.95978182,0.8732
+"Spectral RBF|amr_weight_2.5|k=2,scale=1.25",frequency,0.72,0.959782,0.8798,0.95978182,0.8798
+"Spectral RBF|amr_weight_2.5|k=2,scale=1.25",reason,0.1904,0.959782,0.8798,0.91253333,0.5712
+"Spectral RBF|amr_weight_2.5|k=2,scale=1.25",checks_cleanliness,0.8798,0.912533,0.5712,0.95978182,0.8798
+LCA|full_equal|k=2,frequency,0.8424,0.912533,0.9814,0.95978182,0.9814
+LCA|full_equal|k=2,reason,0.3296,0.959782,0.9814,0.91253333,0.9814
+LCA|full_equal|k=2,checks_cleanliness,0.9814,0.912533,0.9814,1,0.9814
+LCA|full_equal|k=3,frequency,0.3422,0.959782,0.5133,0.91253333,0.5133
+LCA|full_equal|k=3,reason,0.3246,0.959782,0.9748,0.91253333,0.5133
+LCA|full_equal|k=3,checks_cleanliness,0.9748,0.912533,0.5133,1,0.9748
+LCA|full_equal|k=4,frequency,0.291,0.959782,0.4365,0.91253333,0.4365
+LCA|full_equal|k=4,reason,0.233,0.959782,0.7634,0.91253333,0.4365
+LCA|full_equal|k=4,checks_cleanliness,0.7634,0.912533,0.4365,0.95978182,0.7634
+Single question|full_equal|k=2,frequency,0.7838,0.912533,0.3114,0.95978182,0.7838
+Single question|full_equal|k=2,reason,0.7446,0.912533,0.7838,0.95978182,0.7838
+Single question|full_equal|k=2,checks_cleanliness,0.1038,1,0.7838,0.91253333,0.3114

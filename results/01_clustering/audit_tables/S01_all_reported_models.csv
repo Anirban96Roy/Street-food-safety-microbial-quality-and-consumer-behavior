@@ -1,0 +1,17 @@
+candidate_id,cluster_sizes,coverage,full_silhouette,macro_silhouette,worst_cluster_silhouette,median_ari,median_minority_jaccard,balanced_score,final_eligible
+Consensus|full_equal|k=2,"[10, 126]",1,0.48995,0.342144,0.168854,0.743182,0.651515,0.416047,True
+"Spectral RBF|amr_weight_3|k=2,scale=0.5","[19, 117]",1,0.40993,0.418063,0.406776,0.910261,0.897368,0.413997,True
+"Spectral RBF|amr_weight_3|k=2,scale=0.75","[23, 113]",1,0.442735,0.379149,0.283064,0.95675,0.952381,0.410942,True
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.75","[24, 112]",1,0.447531,0.374134,0.260702,1,1,0.410832,True
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.5","[24, 112]",1,0.447531,0.374134,0.260702,0.978791,0.977273,0.410832,True
+"Spectral RBF|amr_weight_2.5|k=2,scale=0.5","[22, 114]",1,0.432556,0.388838,0.324212,0.91342,0.904762,0.410697,True
+"Spectral RBF|amr_weight_2.5|k=2,scale=1.25","[25, 111]",1,0.447698,0.373072,0.25506,1,1,0.410385,True
+"Spectral RBF|amr_upweight|k=2,scale=1","[25, 111]",1,0.447698,0.373072,0.25506,1,1,0.410385,True
+"Spectral RBF|omit_both_amr|k=2,scale=1","[11, 125]",1,0.486446,0.333115,0.150193,0.901684,0.845238,0.409781,True
+"Spectral RBF|amr_downweight|k=2,scale=2","[12, 124]",1,0.477965,0.323336,0.135572,0.826892,0.769231,0.400651,True
+"Spectral RBF|omit_both_amr|k=2,scale=2","[14, 122]",1,0.46975,0.322191,0.136376,0.936501,0.909091,0.39597,True
+"Spectral RBF|full_equal|k=2,scale=1","[33, 103]",1,0.431081,0.334932,0.148128,0.833713,0.833333,0.383006,True
+Single question|full_equal|k=2,"[20, 116]",1,0.436377,0.300509,0.108028,1,1,0.368443,False
+LCA|full_equal|k=2,"[37, 99]",1,0.422477,0.313444,0.074274,0.882325,0.888889,0.36796,True
+LCA|full_equal|k=4,"[7, 11, 32, 86]",1,0.425967,0.28207,0.104696,0.744323,0.666667,0.354019,False
+LCA|full_equal|k=3,"[10, 37, 89]",1,0.400827,0.245046,0.077528,0.821765,0.550505,0.322936,False

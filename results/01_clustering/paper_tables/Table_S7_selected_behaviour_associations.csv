@@ -1,0 +1,7 @@
+model,variable,n,cramers_v,permutation_p,bh_q_within_model,bh_q_all_reported
+Consensus (primary),frequency,136,0.09273,0.782,0.782,0.95978182
+Consensus (primary),reason,136,0.096492,0.772,0.782,0.95978182
+Consensus (primary),checks_cleanliness,136,0.187893,0.1842,0.5526,0.91253333
+AMR-weighted spectral (1.5),frequency,136,0.115538,0.6344,0.8038,0.95978182
+AMR-weighted spectral (1.5),reason,136,0.206917,0.1196,0.3588,0.91253333
+AMR-weighted spectral (1.5),checks_cleanliness,136,0.091084,0.8038,0.8038,0.95978182

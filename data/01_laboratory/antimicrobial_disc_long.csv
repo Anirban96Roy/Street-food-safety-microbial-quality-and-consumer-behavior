@@ -1,0 +1,49 @@
+isolate,disc_label,antimicrobial,potency_ug,recorded_run,numeric_zone_mm,recorded_category,observation_status,original_entry
+Chotpoti B,CIP-5,ciprofloxacin,5,initial,35.0,S,diameter_and_category,35 (S)
+Chotpoti B,NIT-300,nitrofurantoin,300,initial,,R,category_only,R only
+Chotpoti B,CN-10,gentamicin,10,initial,25.0,S,diameter_and_category,25 (S)
+Chotpoti B,MR-10,meropenem,10,initial,15.0,S,diameter_and_category,15 (S)
+Chotpoti B,TE-30,tetracycline,30,initial,,,not_recorded,—
+Chotpoti B,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,29.0,S,diameter_and_category,29 (S)
+Chotpoti S,CIP-5,ciprofloxacin,5,initial,36.0,S,diameter_and_category,36 (S)
+Chotpoti S,NIT-300,nitrofurantoin,300,initial,,R,category_only,R only
+Chotpoti S,CN-10,gentamicin,10,initial,26.0,S,diameter_and_category,26 (S)
+Chotpoti S,MR-10,meropenem,10,initial,14.0,I,diameter_and_category,14 (I)
+Chotpoti S,TE-30,tetracycline,30,initial,,,not_recorded,—
+Chotpoti S,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,,R,category_only,R only
+Chola Y,CIP-5,ciprofloxacin,5,initial,25.0,S,diameter_and_category,25 (S)
+Chola Y,NIT-300,nitrofurantoin,300,initial,,R,category_only,R only
+Chola Y,CN-10,gentamicin,10,initial,,,not_recorded,—
+Chola Y,MR-10,meropenem,10,initial,20.0,S,diameter_and_category,20 (S)
+Chola Y,TE-30,tetracycline,30,initial,12.0,I,diameter_and_category,12 (I)
+Chola Y,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,28.0,S,diameter_and_category,28 (S)
+Chola W,CIP-5,ciprofloxacin,5,initial,26.0,S,diameter_and_category,26 (S)
+Chola W,NIT-300,nitrofurantoin,300,initial,,R,category_only,R only
+Chola W,CN-10,gentamicin,10,initial,,,not_recorded,—
+Chola W,MR-10,meropenem,10,initial,15.0,S,diameter_and_category,15 (S)
+Chola W,TE-30,tetracycline,30,initial,11.0,I,diameter_and_category,11 (I)
+Chola W,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,22.0,S,diameter_and_category,22 (S)
+Fuchka Y,CIP-5,ciprofloxacin,5,initial,35.0,S,diameter_and_category,35 (S)
+Fuchka Y,NIT-300,nitrofurantoin,300,initial,,R,category_only,R only
+Fuchka Y,CN-10,gentamicin,10,initial,,,not_recorded,—
+Fuchka Y,MR-10,meropenem,10,initial,12.0,I,diameter_and_category,12 (I)
+Fuchka Y,TE-30,tetracycline,30,initial,,R,category_only,R only
+Fuchka Y,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,19.0,S,diameter_and_category,19 (S)
+Fuchka W,CIP-5,ciprofloxacin,5,initial,30.0,S,diameter_and_category,30 (S)
+Fuchka W,NIT-300,nitrofurantoin,300,initial,,R,category_only,R only
+Fuchka W,CN-10,gentamicin,10,initial,19.0,S,diameter_and_category,19 (S)
+Fuchka W,MR-10,meropenem,10,initial,10.0,I,diameter_and_category,10 (I)
+Fuchka W,TE-30,tetracycline,30,initial,,,not_recorded,—
+Fuchka W,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,17.0,S,diameter_and_category,17 (S)
+Chicken fry,CIP-5,ciprofloxacin,5,initial,,S,category_only,S only
+Chicken fry,NIT-300,nitrofurantoin,300,initial,,,not_recorded,—
+Chicken fry,CN-10,gentamicin,10,initial,,,not_recorded,—
+Chicken fry,MR-10,meropenem,10,initial,,R,category_only,R only
+Chicken fry,TE-30,tetracycline,30,initial,,S,category_only,S only
+Chicken fry,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,,S,category_only,S only
+Alur chop,CIP-5,ciprofloxacin,5,initial,,S,category_only,S only
+Alur chop,NIT-300,nitrofurantoin,300,initial,,,not_recorded,—
+Alur chop,CN-10,gentamicin,10,initial,,,not_recorded,—
+Alur chop,MR-10,meropenem,10,initial,,R,category_only,R only
+Alur chop,TE-30,tetracycline,30,initial,,S,category_only,S only
+Alur chop,F-300 (repeat),nitrofurantoin,300,repeat_or_separate_record,,S,category_only,S only

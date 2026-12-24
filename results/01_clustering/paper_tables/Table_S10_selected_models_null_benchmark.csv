@@ -1,0 +1,3 @@
+model,balanced_score,null_replicates,exceedances,monte_carlo_p,source
+Consensus (primary),0.416047,99,0,0.01,Reported test
+AMR-weighted spectral (1.5),0.410832,99,0,0.01,Derived from rounded printed maxima; separated by >0.02

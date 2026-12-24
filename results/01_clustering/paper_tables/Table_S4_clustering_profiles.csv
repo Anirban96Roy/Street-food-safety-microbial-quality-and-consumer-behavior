@@ -1,0 +1,33 @@
+model,profile,n,indicator,source,count,percent
+Consensus (primary),Larger profile,126,Hygiene very important,Clustering input,100,79.365079
+Consensus (primary),Larger profile,126,Uncovered food contamination: yes,Clustering input,116,92.063492
+Consensus (primary),Larger profile,126,Foodborne illness well aware,Clustering input,100,79.365079
+Consensus (primary),Larger profile,126,Recognizes at least 3 sources,Clustering input,81,64.285714
+Consensus (primary),Larger profile,126,AMR well aware,Clustering input,71,56.349206
+Consensus (primary),Larger profile,126,Believes AMR exposure possible: yes,Clustering input,102,80.952381
+Consensus (primary),Larger profile,126,Always checks cleanliness,Held-out behaviour,41,32.539683
+Consensus (primary),Larger profile,126,Frequent street-food consumption,Held-out behaviour,53,42.063492
+Consensus (primary),Smaller profile,10,Hygiene very important,Clustering input,2,20
+Consensus (primary),Smaller profile,10,Uncovered food contamination: yes,Clustering input,0,0
+Consensus (primary),Smaller profile,10,Foodborne illness well aware,Clustering input,0,0
+Consensus (primary),Smaller profile,10,Recognizes at least 3 sources,Clustering input,2,20
+Consensus (primary),Smaller profile,10,AMR well aware,Clustering input,3,30
+Consensus (primary),Smaller profile,10,Believes AMR exposure possible: yes,Clustering input,6,60
+Consensus (primary),Smaller profile,10,Always checks cleanliness,Held-out behaviour,1,10
+Consensus (primary),Smaller profile,10,Frequent street-food consumption,Held-out behaviour,4,40
+AMR-weighted spectral (1.5),Larger profile,112,Hygiene very important,Clustering input,86,76.785714
+AMR-weighted spectral (1.5),Larger profile,112,Uncovered food contamination: yes,Clustering input,96,85.714286
+AMR-weighted spectral (1.5),Larger profile,112,Foodborne illness well aware,Clustering input,88,78.571429
+AMR-weighted spectral (1.5),Larger profile,112,Recognizes at least 3 sources,Clustering input,71,63.392857
+AMR-weighted spectral (1.5),Larger profile,112,AMR well aware,Clustering input,74,66.071429
+AMR-weighted spectral (1.5),Larger profile,112,Believes AMR exposure possible: yes,Clustering input,108,96.428571
+AMR-weighted spectral (1.5),Larger profile,112,Always checks cleanliness,Held-out behaviour,36,32.142857
+AMR-weighted spectral (1.5),Larger profile,112,Frequent street-food consumption,Held-out behaviour,44,39.285714
+AMR-weighted spectral (1.5),Smaller profile,24,Hygiene very important,Clustering input,16,66.666667
+AMR-weighted spectral (1.5),Smaller profile,24,Uncovered food contamination: yes,Clustering input,20,83.333333
+AMR-weighted spectral (1.5),Smaller profile,24,Foodborne illness well aware,Clustering input,12,50
+AMR-weighted spectral (1.5),Smaller profile,24,Recognizes at least 3 sources,Clustering input,12,50
+AMR-weighted spectral (1.5),Smaller profile,24,AMR well aware,Clustering input,0,0
+AMR-weighted spectral (1.5),Smaller profile,24,Believes AMR exposure possible: yes,Clustering input,0,0
+AMR-weighted spectral (1.5),Smaller profile,24,Always checks cleanliness,Held-out behaviour,6,25
+AMR-weighted spectral (1.5),Smaller profile,24,Frequent street-food consumption,Held-out behaviour,13,54.166667

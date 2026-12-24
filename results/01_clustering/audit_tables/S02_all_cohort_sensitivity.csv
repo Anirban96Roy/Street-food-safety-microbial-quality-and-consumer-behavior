@@ -1,0 +1,49 @@
+candidate_id,cohort,n,cluster_sizes,full_silhouette,macro_silhouette,ari_shared
+"Spectral RBF|full_equal|k=2,scale=1",primary_136,136,"[33, 103]",0.431081,0.334932,1
+"Spectral RBF|full_equal|k=2,scale=1",all_144,144,"[31, 113]",0.439159,0.338315,0.87441
+"Spectral RBF|full_equal|k=2,scale=1",timestamp_exclusion_134,134,"[28, 106]",0.449395,0.347987,0.871849
+"Spectral RBF|omit_both_amr|k=2,scale=1",primary_136,136,"[11, 125]",0.486446,0.333115,1
+"Spectral RBF|omit_both_amr|k=2,scale=1",all_144,144,"[14, 130]",0.47738,0.322425,0.944151
+"Spectral RBF|omit_both_amr|k=2,scale=1",timestamp_exclusion_134,134,"[11, 123]",0.487958,0.334725,1
+"Spectral RBF|omit_both_amr|k=2,scale=2",primary_136,136,"[14, 122]",0.46975,0.322191,1
+"Spectral RBF|omit_both_amr|k=2,scale=2",all_144,144,"[16, 128]",0.466575,0.319196,1
+"Spectral RBF|omit_both_amr|k=2,scale=2",timestamp_exclusion_134,134,"[14, 120]",0.471552,0.324017,1
+"Spectral RBF|amr_downweight|k=2,scale=2",primary_136,136,"[12, 124]",0.477965,0.323336,1
+"Spectral RBF|amr_downweight|k=2,scale=2",all_144,144,"[16, 128]",0.470251,0.304925,0.898573
+"Spectral RBF|amr_downweight|k=2,scale=2",timestamp_exclusion_134,134,"[12, 122]",0.479835,0.325257,1
+"Spectral RBF|amr_upweight|k=2,scale=1",primary_136,136,"[25, 111]",0.447698,0.373072,1
+"Spectral RBF|amr_upweight|k=2,scale=1",all_144,144,"[27, 117]",0.445939,0.369037,1
+"Spectral RBF|amr_upweight|k=2,scale=1",timestamp_exclusion_134,134,"[25, 109]",0.450385,0.37529,1
+Consensus|full_equal|k=2,primary_136,136,"[10, 126]",0.48995,0.342144,1
+Consensus|full_equal|k=2,all_144,144,"[15, 129]",0.470522,0.313574,0.835128
+Consensus|full_equal|k=2,timestamp_exclusion_134,134,"[10, 124]",0.49145,0.343758,1
+"Spectral RBF|amr_weight_3|k=2,scale=0.5",primary_136,136,"[19, 117]",0.40993,0.418063,1
+"Spectral RBF|amr_weight_3|k=2,scale=0.5",all_144,144,"[23, 121]",0.425183,0.390056,0.88653
+"Spectral RBF|amr_weight_3|k=2,scale=0.5",timestamp_exclusion_134,134,"[22, 112]",0.43521,0.390814,0.885777
+"Spectral RBF|amr_weight_3|k=2,scale=0.75",primary_136,136,"[23, 113]",0.442735,0.379149,1
+"Spectral RBF|amr_weight_3|k=2,scale=0.75",all_144,144,"[25, 119]",0.440796,0.372707,1
+"Spectral RBF|amr_weight_3|k=2,scale=0.75",timestamp_exclusion_134,134,"[23, 111]",0.445352,0.381214,1
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.75",primary_136,136,"[24, 112]",0.447531,0.374134,1
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.75",all_144,144,"[26, 118]",0.445599,0.369349,1
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.75",timestamp_exclusion_134,134,"[24, 110]",0.450116,0.376244,1
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.5",primary_136,136,"[24, 112]",0.447531,0.374134,1
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.5",all_144,144,"[26, 118]",0.445599,0.369349,1
+"Spectral RBF|amr_weight_1.5|k=2,scale=0.5",timestamp_exclusion_134,134,"[24, 110]",0.450116,0.376244,1
+"Spectral RBF|amr_weight_2.5|k=2,scale=0.5",primary_136,136,"[22, 114]",0.432556,0.388838,1
+"Spectral RBF|amr_weight_2.5|k=2,scale=0.5",all_144,144,"[26, 118]",0.445599,0.369349,0.928097
+"Spectral RBF|amr_weight_2.5|k=2,scale=0.5",timestamp_exclusion_134,134,"[22, 112]",0.43521,0.390814,1
+"Spectral RBF|amr_weight_2.5|k=2,scale=1.25",primary_136,136,"[25, 111]",0.447698,0.373072,1
+"Spectral RBF|amr_weight_2.5|k=2,scale=1.25",all_144,144,"[27, 117]",0.445939,0.369037,1
+"Spectral RBF|amr_weight_2.5|k=2,scale=1.25",timestamp_exclusion_134,134,"[25, 109]",0.450385,0.37529,1
+LCA|full_equal|k=2,primary_136,136,"[37, 99]",0.422477,0.313444,1
+LCA|full_equal|k=2,all_144,144,"[40, 104]",0.417431,0.310565,1
+LCA|full_equal|k=2,timestamp_exclusion_134,134,"[35, 99]",0.429749,0.317952,0.968701
+LCA|full_equal|k=3,primary_136,136,"[10, 37, 89]",0.400827,0.245046,1
+LCA|full_equal|k=3,all_144,144,"[12, 40, 92]",0.395594,0.249017,1
+LCA|full_equal|k=3,timestamp_exclusion_134,134,"[13, 30, 91]",0.41363,0.26059,0.887963
+LCA|full_equal|k=4,primary_136,136,"[7, 11, 32, 86]",0.425967,0.28207,1
+LCA|full_equal|k=4,all_144,144,"[9, 13, 34, 88]",0.414442,0.264738,0.970572
+LCA|full_equal|k=4,timestamp_exclusion_134,134,"[7, 11, 31, 85]",0.42917,0.283294,1
+Single question|full_equal|k=2,primary_136,136,"[20, 116]",0.436377,0.300509,1
+Single question|full_equal|k=2,all_144,144,"[22, 122]",0.436787,0.299631,1
+Single question|full_equal|k=2,timestamp_exclusion_134,134,"[20, 114]",0.438092,0.302166,1

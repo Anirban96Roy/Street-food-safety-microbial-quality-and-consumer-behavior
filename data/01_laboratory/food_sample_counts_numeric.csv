@@ -1,0 +1,7 @@
+food,vendor_code,vendor_hygiene_pct_reported,tvc_cfu_g,log10_tvc_calculated,selected_isolates_n
+Fuchka,V4,56.41,1780000,6.250420002308894,2
+Alur chop,V1,64.1,358400,5.554368000990087,1
+Chola,V2,46.15,227000,5.3560258571931225,2
+Chotpoti,V4,56.41,7980,3.9020028913507296,2
+Singara,V1,64.1,2667,3.4260230156898763,0
+Chicken fry,V3,64.1,1600,3.2041199826559246,1

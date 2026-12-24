@@ -1,0 +1,87 @@
+cohort: 136 positive outcome 42
+original_136 gap
+                              indicator  positive_n  not_always_n   gap_pct  gap_ci_low  gap_ci_high  always_positive_n  always_other_n  other_n  always_positive_pct  always_other_pct  odds_ratio        p     q_BH
+                Hygiene very important         102            65 63.725490   54.054172    72.400489                 37               5       34            36.274510         14.705882    3.301538 0.019161 0.095803
+   Uncovered-food contamination belief         116            78 67.241379   58.267729    75.109702                 38               4       20            32.758621         20.000000    1.948718 0.304861 0.762152
+      Well aware of foodborne diseases         100            68 68.000000   58.337381    76.330853                 32              10       36            32.000000         27.777778    1.223529 0.680119 0.822675
+                     Well aware of AMR          74            50 67.567568   56.265299    77.135925                 24              18       62            32.432432         29.032258    1.173333 0.712259 0.822675
+Belief in AMR exposure via street food         108            74 68.518519   59.251463    76.513450                 34               8       28            31.481481         28.571429    1.148649 0.822675 0.822675
+original_136 association min q 0.9436 rules min q 0.13412410977256176
+original_136 PRIORITY
+        food   cfu_g  log10_cfu_g  selection_n  selection_pct    score  rank  pop_ci_low  pop_ci_high  product_rank  rank_average_rank
+     Fuchka 1780000     6.250420           54      39.705882 0.627907     1   31.874216    48.103109             1                  1
+  Alur chop  358400     5.554368           57      41.911765 0.548545     2   33.953024    50.314874             2                  1
+    Singara    2667     3.426023           86      63.235294 0.536422     3   54.872006    70.871433             4                  3
+      Chola  227000     5.356026           49      36.029412 0.422967     4   28.446945    44.379426             3                  4
+   Chotpoti    7980     3.902003           47      34.558824 0.161058     5   27.089612    42.876376             5                  5
+Chicken fry    1600     3.204120           43      31.617647 0.000000     6   24.399414    39.845810             6                  6 
+        food  mean_score   ci_low  ci_high  top_rank_frequency  top_two_frequency  median_rank  rank_low  rank_high
+     Fuchka    0.640013 0.500000 0.788904             0.81375            0.94975          1.0       1.0        3.0
+  Alur chop    0.558747 0.441310 0.671469             0.15200            0.64675          2.0       1.0        4.0
+      Chola    0.437056 0.353200 0.575452             0.00250            0.02550          4.0       2.0        4.0
+   Chotpoti    0.174481 0.114546 0.289546             0.00000            0.00000          5.0       5.0        5.0
+    Singara    0.536403 0.536422 0.536422             0.03175            0.37800          3.0       1.0        4.0
+Chicken fry    0.015790 0.000000 0.100000             0.00000            0.00000          6.0       6.0        6.0 rho 0.3714285714285715
+all_144 gap
+                              indicator  positive_n  not_always_n   gap_pct  gap_ci_low  gap_ci_high  always_positive_n  always_other_n  other_n  always_positive_pct  always_other_pct  odds_ratio        p     q_BH
+                Hygiene very important         107            68 63.551402   54.109613    72.053882                 39               5       37            36.448598         13.513514    3.670588 0.012125 0.060625
+   Uncovered-food contamination belief         122            82 67.213115   58.468972    74.906356                 40               4       22            32.786885         18.181818    2.195122 0.214015 0.535036
+      Well aware of foodborne diseases         105            71 67.619048   58.184395    75.810004                 34              10       39            32.380952         25.641026    1.388732 0.542586 0.662378
+                     Well aware of AMR          78            52 66.666667   55.641410    76.127330                 26              18       66            33.333333         27.272727    1.333333 0.471476 0.662378
+Belief in AMR exposure via street food         114            78 68.421053   59.406571    76.234536                 36               8       30            31.578947         26.666667    1.269231 0.662378 0.662378
+all_144 association min q 0.9 rules min q 0.08487433557096476
+all_144 PRIORITY
+        food   cfu_g  log10_cfu_g  selection_n  selection_pct    score  rank  pop_ci_low  pop_ci_high  product_rank  rank_average_rank
+     Fuchka 1780000     6.250420           57      39.583333 0.622222     1   31.966478    47.741515             1                  1
+  Alur chop  358400     5.554368           60      41.666667 0.541310     2   33.933256    49.833138             2                  1
+    Singara    2667     3.426023           91      63.194444 0.536422     3   55.070021    70.633189             3                  3
+      Chola  227000     5.356026           50      34.722222 0.397644     4   27.434676    42.803713             4                  4
+   Chotpoti    7980     3.902003           49      34.027778 0.147879     5   26.794095    42.091493             5                  5
+Chicken fry    1600     3.204120           46      31.944444 0.000000     6   24.883092    39.944095             6                  6 
+        food  mean_score   ci_low  ci_high  top_rank_frequency  top_two_frequency  median_rank  rank_low  rank_high
+     Fuchka    0.639768 0.510633 0.781264             0.83700            0.95675          1.0       1.0        3.0
+  Alur chop    0.555443 0.441310 0.663532             0.13150            0.64400          2.0       1.0        3.0
+      Chola    0.419863 0.353200 0.551117             0.00225            0.01350          4.0       3.0        4.0
+   Chotpoti    0.168408 0.114546 0.281213             0.00000            0.00000          5.0       5.0        5.0
+    Singara    0.536422 0.536422 0.536422             0.02925            0.38575          3.0       1.0        4.0
+Chicken fry    0.022121 0.000000 0.113218             0.00000            0.00000          6.0       6.0        6.0 rho 0.3714285714285715
+original_136 outer fold 1
+original_136 outer fold 2
+original_136 outer fold 3
+original_136 outer fold 4
+original_136 outer fold 5
+original_136 outer fold 6
+original_136 outer fold 7
+original_136 outer fold 8
+original_136 outer fold 9
+original_136 outer fold 10
+original_136 outer fold 11
+original_136 outer fold 12
+original_136 outer fold 13
+original_136 outer fold 14
+original_136 outer fold 15
+original_136 ML
+               model  auroc_mean  auroc_std  balanced_accuracy_mean  balanced_accuracy_std  macro_f1_mean  macro_f1_std  accuracy_mean  accuracy_std  ap_mean   ap_std  mcc_mean  mcc_std  brier_mean  brier_std  train_auroc_mean  train_auroc_std
+              Dummy    0.500000   0.000000                0.500000               0.000000       0.408677      0.005708       0.691270      0.016237 0.308730 0.016237  0.000000 0.000000    0.213554   0.006290          0.500000         0.000000
+Logistic regression    0.423641   0.108156                0.492471               0.062573       0.465045      0.075365       0.592857      0.086688 0.366683 0.105353 -0.016663 0.139421    0.282267   0.052778          0.768999         0.053877
+      Random forest    0.478915   0.098790                0.496857               0.058449       0.444575      0.075149       0.615520      0.121397 0.408605 0.110516 -0.002024 0.121655    0.231560   0.019514          0.778099         0.049048
+all_144 outer fold 1
+all_144 outer fold 2
+all_144 outer fold 3
+all_144 outer fold 4
+all_144 outer fold 5
+all_144 outer fold 6
+all_144 outer fold 7
+all_144 outer fold 8
+all_144 outer fold 9
+all_144 outer fold 10
+all_144 outer fold 11
+all_144 outer fold 12
+all_144 outer fold 13
+all_144 outer fold 14
+all_144 outer fold 15
+all_144 ML
+               model  auroc_mean  auroc_std  balanced_accuracy_mean  balanced_accuracy_std  macro_f1_mean  macro_f1_std  accuracy_mean  accuracy_std  ap_mean   ap_std  mcc_mean  mcc_std  brier_mean  brier_std  train_auroc_mean  train_auroc_std
+              Dummy    0.500000   0.000000                0.500000               0.000000       0.409864      0.003521       0.694581      0.010198 0.305419 0.010198  0.000000 0.000000    0.212191   0.003883          0.500000         0.000000
+Logistic regression    0.505903   0.128560                0.517593               0.077534       0.479218      0.087269       0.588177      0.108250 0.407961 0.105096  0.032508 0.145980    0.244096   0.023297          0.751280         0.028810
+      Random forest    0.537153   0.142065                0.523889               0.094672       0.495314      0.092388       0.560345      0.096492 0.420520 0.126684  0.043965 0.178183    0.240440   0.014447          0.793855         0.042018

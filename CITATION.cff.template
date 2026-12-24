@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Draft citation metadata. Confirm all repository authors, roles, permissions and release details before renaming to CITATION.cff."
+title: "Nir: Street Food Safety in Kushtia, Bangladesh — Aggregate Data, Analysis Code and Results"
+type: dataset
+version: "0.1.0"
+authors:
+  - family-names: Ahmed
+    given-names: Shaown
+  - family-names: Saha
+    given-names: Rinky Rani
+# Add other confirmed contributors and repository-code authors only after agreement.
+# Add confirmed date-released, repository-code, url and doi (only if assigned).

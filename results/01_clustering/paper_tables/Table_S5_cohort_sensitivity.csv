@@ -1,0 +1,7 @@
+model,cohort,n,cluster_sizes,full_silhouette,macro_silhouette,ari_shared
+Consensus (primary),primary_136,136,"[10, 126]",0.48995,0.342144,1
+Consensus (primary),all_144,144,"[15, 129]",0.470522,0.313574,0.835128
+Consensus (primary),timestamp_exclusion_134,134,"[10, 124]",0.49145,0.343758,1
+AMR-weighted spectral (1.5),primary_136,136,"[24, 112]",0.447531,0.374134,1
+AMR-weighted spectral (1.5),all_144,144,"[26, 118]",0.445599,0.369349,1
+AMR-weighted spectral (1.5),timestamp_exclusion_134,134,"[24, 110]",0.450116,0.376244,1

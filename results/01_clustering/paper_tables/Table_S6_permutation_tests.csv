@@ -1,0 +1,7 @@
+statistic,comparison,observed,n_permutations,p
+full_silhouette,observed_grid_max,0.48995,99,0.01
+full_silhouette,selected_model,0.48995,99,0.01
+macro_silhouette,observed_grid_max,0.418063,99,0.05
+macro_silhouette,selected_model,0.342144,99,0.99
+balanced_score,observed_grid_max,0.416047,99,0.01
+balanced_score,selected_model,0.416047,99,0.01

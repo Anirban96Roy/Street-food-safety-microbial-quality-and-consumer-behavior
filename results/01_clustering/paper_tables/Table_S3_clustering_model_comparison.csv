@@ -1,0 +1,9 @@
+model,role,cluster_sizes,coverage,full_silhouette,macro_silhouette,worst_cluster_silhouette,median_ari,median_minority_jaccard,balanced_score,final_eligible
+Consensus (primary),Primary,"[10, 126]",1,0.48995,0.342144,0.168854,0.743182,0.651515,0.416047,True
+AMR-weighted spectral (1.5),Complementary,"[24, 112]",1,0.447531,0.374134,0.260702,1,1,0.410832,True
+Equal-weight spectral baseline,Comparator,"[33, 103]",1,0.431081,0.334932,0.148128,0.833713,0.833333,0.383006,True
+Spectral without AMR,Comparator,"[11, 125]",1,0.486446,0.333115,0.150193,0.901684,0.845238,0.409781,True
+AMR-weighted spectral (2.0),Comparator,"[25, 111]",1,0.447698,0.373072,0.25506,1,1,0.410385,True
+AMR-weighted spectral (3.0),Comparator,"[19, 117]",1,0.40993,0.418063,0.406776,0.910261,0.897368,0.413997,True
+Latent class analysis (2 classes),Comparator,"[37, 99]",1,0.422477,0.313444,0.074274,0.882325,0.888889,0.36796,True
+Single-question rule,Comparator,"[20, 116]",1,0.436377,0.300509,0.108028,1,1,0.368443,False

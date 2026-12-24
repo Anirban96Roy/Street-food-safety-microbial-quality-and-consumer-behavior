@@ -1,0 +1,56 @@
+file,rows,columns
+data/01_laboratory/Table_1_food_counts.csv,6,Food sample | Vendor | Hygiene score (%) | TVC (CFU/g) | log₁₀ CFU/g | Selected isolates (n)
+data/01_laboratory/Table_2_isolate_characterization.csv,8,Isolate | Gram / cell shape | Catalase | Oxidase | TSI slant / butt | MacConkey agar | XLD agar
+data/01_laboratory/Table_3_antimicrobial_disc_results.csv,8,Isolate | CIP-5 | NIT-300 | CN-10 | MR-10 | TE-30 | F-300 (repeat)
+data/01_laboratory/antimicrobial_disc_long.csv,48,isolate | disc_label | antimicrobial | potency_ug | recorded_run | numeric_zone_mm | recorded_category | observation_status | original_entry
+data/01_laboratory/food_sample_counts_numeric.csv,6,food | vendor_code | vendor_hygiene_pct_reported | tvc_cfu_g | log10_tvc_calculated | selected_isolates_n
+data/02_vendor_hygiene/Table_4_vendor_hygiene.csv,24,Hygiene indicator / reported practice | V1 | V2 | V3 | V4
+data/03_consumer_survey/Table_5_consumer_survey.csv,40,Survey item | Response | Count | Percent
+data/03_consumer_survey/Table_S2_consumer_cross_tabulations.csv,14,Comparison | Group | Response | n | Group n | Percent
+results/01_clustering/audit_tables/S01_all_reported_models.csv,16,candidate_id | cluster_sizes | coverage | full_silhouette | macro_silhouette | worst_cluster_silhouette | median_ari | median_minority_jaccard | balanced_score | final_eligible
+results/01_clustering/audit_tables/S02_all_cohort_sensitivity.csv,48,candidate_id | cohort | n | cluster_sizes | full_silhouette | macro_silhouette | ari_shared
+results/01_clustering/audit_tables/S03_corrected_behaviour_associations_all_48.csv,48,candidate_id | variable | n | cramers_v | permutation_p | bh_q_all_reported | bh_q_within_model
+results/01_clustering/audit_tables/S04_LCA_diagnostics.csv,3,candidate_id | lca_bic | lca_mean_max_posterior | lca_converged | full_silhouette | macro_silhouette
+results/01_clustering/audit_tables/S05_BH_correction_audit.csv,48,candidate_id | variable | permutation_p | bh_q_all_reported_incorrect | bh_q_within_model_incorrect | bh_q_all_reported_corrected | bh_q_within_model_corrected
+results/01_clustering/audit_tables/S06_permutation_balanced_maxima_rounded.csv,99,permutation | max_balanced_score_rounded
+results/01_clustering/audit_tables/S07_cluster_level_silhouette.csv,4,model | profile | n | mean_silhouette | negative_count
+results/01_clustering/audit_tables/S08_cross_model_membership.csv,2,consensus_profile | Larger profile | Smaller profile
+results/01_clustering/audit_tables/S09_cross_model_agreement.csv,3,comparison | ARI
+results/01_clustering/audit_tables/S10_selected_models_balanced_null.csv,2,model | balanced_score | null_replicates | exceedances | monte_carlo_p | source
+results/01_clustering/paper_tables/Table_S10_selected_models_null_benchmark.csv,2,model | balanced_score | null_replicates | exceedances | monte_carlo_p | source
+results/01_clustering/paper_tables/Table_S3_clustering_model_comparison.csv,8,model | role | cluster_sizes | coverage | full_silhouette | macro_silhouette | worst_cluster_silhouette | median_ari | median_minority_jaccard | balanced_score | final_eligible
+results/01_clustering/paper_tables/Table_S4_clustering_profiles.csv,32,model | profile | n | indicator | source | count | percent
+results/01_clustering/paper_tables/Table_S5_cohort_sensitivity.csv,6,model | cohort | n | cluster_sizes | full_silhouette | macro_silhouette | ari_shared
+results/01_clustering/paper_tables/Table_S6_permutation_tests.csv,6,statistic | comparison | observed | n_permutations | p
+results/01_clustering/paper_tables/Table_S7_selected_behaviour_associations.csv,6,model | variable | n | cramers_v | permutation_p | bh_q_within_model | bh_q_all_reported
+results/01_clustering/paper_tables/Table_S8_all_behaviour_tests_corrected.csv,48,candidate_id | variable | n | cramers_v | permutation_p | bh_q_all_reported | bh_q_within_model
+results/01_clustering/paper_tables/Table_S9_cross_model_agreement.csv,3,comparison | ARI
+results/02_computational_analysis/tables/Table_6_manuscript_food_monitoring_priorities.csv,6,food | selection_n | selection_pct | log10_cfu_g | score | rank | bootstrap_first_pct
+results/02_computational_analysis/tables/all_144_associations.csv,14,feature | cramers_v | p | valid_n | q_BH
+results/02_computational_analysis/tables/all_144_awareness_gap.csv,5,indicator | positive_n | not_always_n | gap_pct | gap_ci_low | gap_ci_high | always_positive_n | always_other_n | other_n | always_positive_pct | always_other_pct | odds_ratio | p | q_BH
+results/02_computational_analysis/tables/all_144_food_correlation.csv,1,food_categories | rho | p_exact
+results/02_computational_analysis/tables/all_144_ml_confusion_repeat1.csv,3,model | tn | fp | fn | tp
+results/02_computational_analysis/tables/all_144_ml_curves_repeat1.csv,418,model | curve | x | y
+results/02_computational_analysis/tables/all_144_ml_folds.csv,45,model | repeat | fold | auroc | balanced_accuracy | macro_f1 | accuracy | ap | mcc | brier | train_auroc
+results/02_computational_analysis/tables/all_144_ml_importance_folds.csv,420,model | repeat | fold | feature | importance
+results/02_computational_analysis/tables/all_144_ml_importance_summary.csv,28,model | feature | mean | std
+results/02_computational_analysis/tables/all_144_ml_parameters.csv,45,model | repeat | fold | parameters
+results/02_computational_analysis/tables/all_144_ml_summary.csv,3,model | auroc_mean | auroc_std | balanced_accuracy_mean | balanced_accuracy_std | macro_f1_mean | macro_f1_std | accuracy_mean | accuracy_std | ap_mean | ap_std | mcc_mean | mcc_std | brier_mean | brier_std | train_auroc_mean | train_auroc_std
+results/02_computational_analysis/tables/all_144_priority.csv,6,food | cfu_g | log10_cfu_g | selection_n | selection_pct | score | rank | pop_ci_low | pop_ci_high | product_rank | rank_average_rank
+results/02_computational_analysis/tables/all_144_priority_bootstrap.csv,6,food | mean_score | ci_low | ci_high | top_rank_frequency | top_two_frequency | median_rank | rank_low | rank_high
+results/02_computational_analysis/tables/all_144_rules.csv,42,antecedent | outcome | antecedent_n | joint_n | support | confidence | lift | p | q_BH_all_tested | meets_display_threshold
+results/02_computational_analysis/tables/all_144_weight_sensitivity.csv,126,food | microbial_weight | score | rank
+results/02_computational_analysis/tables/original_136_associations.csv,14,feature | cramers_v | p | valid_n | q_BH
+results/02_computational_analysis/tables/original_136_awareness_gap.csv,5,indicator | positive_n | not_always_n | gap_pct | gap_ci_low | gap_ci_high | always_positive_n | always_other_n | other_n | always_positive_pct | always_other_pct | odds_ratio | p | q_BH
+results/02_computational_analysis/tables/original_136_food_correlation.csv,1,food_categories | rho | p_exact
+results/02_computational_analysis/tables/original_136_ml_confusion_repeat1.csv,3,model | tn | fp | fn | tp
+results/02_computational_analysis/tables/original_136_ml_curves_repeat1.csv,397,model | curve | x | y
+results/02_computational_analysis/tables/original_136_ml_folds.csv,45,model | repeat | fold | auroc | balanced_accuracy | macro_f1 | accuracy | ap | mcc | brier | train_auroc
+results/02_computational_analysis/tables/original_136_ml_importance_folds.csv,420,model | repeat | fold | feature | importance
+results/02_computational_analysis/tables/original_136_ml_importance_summary.csv,28,model | feature | mean | std
+results/02_computational_analysis/tables/original_136_ml_parameters.csv,45,model | repeat | fold | parameters
+results/02_computational_analysis/tables/original_136_ml_summary.csv,3,model | auroc_mean | auroc_std | balanced_accuracy_mean | balanced_accuracy_std | macro_f1_mean | macro_f1_std | accuracy_mean | accuracy_std | ap_mean | ap_std | mcc_mean | mcc_std | brier_mean | brier_std | train_auroc_mean | train_auroc_std
+results/02_computational_analysis/tables/original_136_priority.csv,6,food | cfu_g | log10_cfu_g | selection_n | selection_pct | score | rank | pop_ci_low | pop_ci_high | product_rank | rank_average_rank
+results/02_computational_analysis/tables/original_136_priority_bootstrap.csv,6,food | mean_score | ci_low | ci_high | top_rank_frequency | top_two_frequency | median_rank | rank_low | rank_high
+results/02_computational_analysis/tables/original_136_rules.csv,42,antecedent | outcome | antecedent_n | joint_n | support | confidence | lift | p | q_BH_all_tested | meets_display_threshold
+results/02_computational_analysis/tables/original_136_weight_sensitivity.csv,126,food | microbial_weight | score | rank

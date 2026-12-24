@@ -1,0 +1,5 @@
+model,profile,n,mean_silhouette,negative_count
+Consensus (primary),Larger profile,126,0.51543358,1
+Consensus (primary),Smaller profile,10,0.16885368,0
+AMR-weighted spectral (1.5),Larger profile,112,0.48756553,1
+AMR-weighted spectral (1.5),Smaller profile,24,0.26070236,0
