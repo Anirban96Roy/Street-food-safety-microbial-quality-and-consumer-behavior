@@ -1,4 +1,4 @@
-# Nir: Street Food Safety in Kushtia, Bangladesh
+# Street Food Safety in Kushtia, Bangladesh
 
 ## Status and scope
 
