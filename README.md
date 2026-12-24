@@ -4,7 +4,7 @@
 
 **Repository release candidate (v0.1.0, not yet published).** This repository organizes the original study's paper-level data and the subsequent exploratory consumer-behaviour/food-monitoring analysis. It is intended to support reproducibility of the manuscript, not to publish unapproved participant records or claim validated prediction of food-related illness.
 
-The original field and laboratory study was conducted by Shaown Ahmed and Rinky Rani Saha. Final repository authorship, computational contributor roles, data ownership, sharing permissions and any citation/DOI must be confirmed by the study team before release.
+The original field and laboratory study was conducted by Shaown Ahmed and Rinky Rani Saha, with Anirban Roy contributing to computational analysis, statistical validation, data visualization, and reproducibility. Final authorship, contributor roles, data ownership, sharing permissions, and citation or DOI details must be confirmed by the research team before public release.
 
 Primary cohort: 136 consumers. All 144 responses were used only as an overlapping sensitivity cohort. Six food samples (one per food type), four vendors, eight selected bacterial isolates. See the limitations in docs/DATA_DICTIONARY.md.
 
